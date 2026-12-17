@@ -1,0 +1,34 @@
+# --- Data (large / licensed; see README "Data") ---
+data/raw/*.xlsx
+data/raw/transaction_data.csv
+data/processed/transactions_df_preprocessed.csv
+data/processed/full_df_all_features.csv
+*.zip
+*.parquet
+*.feather
+
+# --- Models (only the small XGBoost simulator is versioned) ---
+*.pkl
+*.pt
+*.pth
+*.h5
+*.npy
+
+# --- Python / Jupyter ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
+.idea/
+*.Rhistory
+catboost_info/
